@@ -1,47 +1,39 @@
-# MyApp – Website
+# CodeX – Website
 
-Statische Landingpage mit Download-Link für die macOS-App.
+Statische Seite für den Code-Editor CodeX (macOS, Apple Silicon und Intel). Kein Build-Schritt nötig.
 
-## In WebStorm öffnen
-
-*File → Open…* → diesen Ordner wählen. `index.html` öffnen und oben rechts auf das
-Browser-Symbol klicken – WebStorm startet dafür automatisch einen lokalen Server.
-
-Alternativ im Terminal:
+## Lokal ansehen
 
 ```sh
 python3 -m http.server 8080
 ```
 
-und <http://localhost:8080> öffnen.
+Dann <http://localhost:8080> öffnen.
 
 ## Aufbau
 
-| Datei / Ordner        | Inhalt                                          |
-|-----------------------|-------------------------------------------------|
-| `index.html`          | Startseite                                      |
-| `styles.css`          | Gestaltung (Dark Theme, responsive)             |
-| `main.js`             | Scroll-Animationen, Prüfsumme kopieren          |
-| `assets/`             | App-Icon und Screenshots                        |
-| `downloads/`          | Die macOS-App als ZIP                           |
+| Datei / Ordner | Inhalt |
+| --- | --- |
+| `index.html` | Startseite |
+| `styles.css` | Gestaltung (Farben wie das Oceanic-Theme im Editor) |
+| `main.js` | Prüfsumme kopieren, Jahreszahl |
+| `assets/` | Logo und Screenshots |
 | `impressum.html`, `datenschutz.html` | Vorlagen – **vor dem Veröffentlichen ausfüllen** |
+
+## Downloads
+
+Die App-Dateien (je ca. 125 MB) liegen nicht im Repository, sondern als Anhänge an einem
+GitHub-Release, weil GitHub einzelne Dateien über 100 MB nicht annimmt:
+<https://github.com/leonhr03/codeEditorWebsite/releases>
 
 ## Neue Version veröffentlichen
 
-1. In Xcode eine Release-Version bauen (*Product → Archive* oder `xcodebuild -configuration Release`).
-2. Die App packen:
-   ```sh
-   ditto -c -k --sequesterRsrc --keepParent MyApp.app downloads/MyApp-<version>-macOS.zip
-   ```
-3. Prüfsumme und Größe ermitteln:
-   ```sh
-   shasum -a 256 downloads/MyApp-<version>-macOS.zip
-   stat -f %z downloads/MyApp-<version>-macOS.zip
-   ```
-4. In `index.html` Dateiname, Version, Größe und SHA-256 anpassen (Suche nach `1.0`).
+1. Im CodeX-Projekt bauen: `npx vite build && npx electron-builder --mac dmg --arm64 --x64`
+2. Beide DMG-Dateien als `CodeX-<version>-AppleSilicon.dmg` und `CodeX-<version>-Intel.dmg` an ein neues Release hängen.
+3. Prüfsummen ermitteln: `shasum -a 256 <datei>.dmg`
+4. In `index.html` Version, Größe, Links und SHA-256 anpassen.
 
 ## Hinweis zur Notarisierung
 
-Die App ist signiert, aber nicht von Apple notarisiert. Besucher müssen sie deshalb beim
-ersten Start unter *Systemeinstellungen → Datenschutz & Sicherheit* freigeben (steht so auch
-auf der Seite). Mit einem Apple-Developer-Account und `xcrun notarytool` entfällt dieser Schritt.
+Die App ist ad-hoc signiert, aber nicht von Apple notarisiert. Besucher müssen sie beim ersten Start
+unter *Systemeinstellungen → Datenschutz & Sicherheit* freigeben (steht so auch auf der Seite).

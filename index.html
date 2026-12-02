@@ -1,348 +1,256 @@
 <!doctype html>
-<html lang="de" class="no-js">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MyApp – Der Code-Editor für macOS</title>
-  <meta name="description" content="MyApp ist ein nativer Code-Editor für macOS: Projekte aus Vorlagen starten, mit echten Code-Vorschlägen schreiben und Fehler sofort sehen. Jetzt für macOS herunterladen.">
-  <meta name="theme-color" content="#0b0c10">
-  <meta property="og:title" content="MyApp – Der Code-Editor für macOS">
-  <meta property="og:description" content="Projekte in Sekunden starten, Code-Vorschläge wie in WebStorm, Fehler sofort sehen – nativ für macOS.">
-  <meta property="og:image" content="assets/screenshots/editor.jpg">
+  <title>CodeX – Code-Editor für macOS</title>
+  <meta name="description" content="CodeX ist ein Code-Editor für macOS mit Projektvorlagen, Git, GitHub, Terminal und mehreren Fenstern. Für Apple Silicon und Intel.">
+  <meta name="theme-color" content="#1a2426">
+  <meta property="og:title" content="CodeX – Code-Editor für macOS">
+  <meta property="og:description" content="Projekte aus Vorlagen starten, Git und GitHub direkt im Editor, mehrere Fenster mit eigenen Projekten. Für Apple Silicon und Intel.">
+  <meta property="og:image" content="assets/screenshots/ide.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
 
-  <!-- Navigation -->
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a class="brand" href="#top" aria-label="MyApp Startseite">
-        <img src="assets/icon.svg" alt="" width="28" height="28">
-        <span>MyApp</span>
+      <a class="brand" href="#top" aria-label="CodeX Startseite">
+        <img src="assets/icon.svg" alt="" width="26" height="26">
+        <span>CodeX</span>
       </a>
       <nav class="nav__links" aria-label="Hauptnavigation">
         <a href="#funktionen">Funktionen</a>
-        <a href="#einblicke">Einblicke</a>
+        <a href="#fenster">Fenster</a>
         <a href="#download">Download</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="btn btn--small btn--primary" href="#download">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
-        Download
-      </a>
+      <a class="btn btn--small" href="#download">Download</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section class="hero">
-      <div class="hero__glow" aria-hidden="true"></div>
-      <div class="container hero__content">
-        <a class="pill reveal" href="#download">
-          <span class="pill__dot"></span>
-          Version 1.0 ist da – jetzt für macOS laden
-          <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-        </a>
-
-        <h1 class="hero__title reveal">
-          Der Code-Editor für macOS,<br>
-          <span class="gradient-text">der mitdenkt.</span>
-        </h1>
-
-        <p class="hero__lead reveal">
-          Projekte aus Vorlagen starten, mit echten Code-Vorschlägen schreiben und Fehler sehen,
-          bevor sie passieren. Nativ gebaut, blitzschnell und mit allem, was du für React,
-          React&nbsp;Native, Python, Go und Swift brauchst.
+      <div class="container">
+        <p class="hero__label">Version 1.0 · macOS · Apple Silicon und Intel</p>
+        <h1>Ein Code-Editor, der sich wie ein Werkzeug anfühlt.</h1>
+        <p class="hero__lead">
+          CodeX bringt Projektvorlagen, Git, GitHub und ein echtes Terminal in ein einziges Fenster.
+          Du kannst beliebig viele Fenster öffnen, jedes mit seinem eigenen Projekt.
         </p>
-
-        <div class="hero__actions reveal">
-          <a class="btn btn--primary btn--large" href="downloads/MyApp-1.0-macOS.zip" download>
-            <svg class="icon icon--apple" viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.68 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.52-.71 2.84-.71 1.33 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.33-3.5ZM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.22Z"/></svg>
-            <span class="btn__text">
-              <strong>Download für macOS</strong>
-              <small>Version 1.0 · 1,7 MB · Apple Silicon</small>
-            </span>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="https://github.com/leonhr03/codeEditorWebsite/releases/download/v1.0.0/CodeX-1.0.0-AppleSilicon.dmg">
+            <strong>Download für Apple Silicon</strong>
+            <small>M1, M2, M3, M4 · 125 MB</small>
           </a>
-          <a class="btn btn--ghost btn--large" href="#funktionen">Funktionen ansehen</a>
+          <a class="btn" href="https://github.com/leonhr03/codeEditorWebsite/releases/download/v1.0.0/CodeX-1.0.0-Intel.dmg">
+            <strong>Download für Intel</strong>
+            <small>Macs mit Intel-Prozessor · 132 MB</small>
+          </a>
         </div>
-        <p class="hero__note reveal">Erfordert macOS 27 oder neuer.</p>
+        <p class="hero__note">Du weißt nicht, welchen Chip dein Mac hat? <a href="#welcher-mac">So findest du es heraus.</a></p>
 
-        <figure class="window window--native window--hero reveal">
-          <img src="assets/screenshots/editor.jpg" width="2400" height="1507"
-               alt="MyApp mit geöffnetem React-Projekt: Dateibaum, Editor mit Syntax-Hervorhebung und integriertes Terminal mit laufendem Vite-Dev-Server">
+        <figure class="shot shot--hero" style="margin:0">
+          <img src="assets/screenshots/ide.jpg" width="2400" height="1500"
+               alt="CodeX mit geöffnetem Projekt: Dateibaum links, Editor mit hervorgehobenem Code, darunter das Terminal">
         </figure>
       </div>
     </section>
 
-    <!-- Supported stacks -->
-    <section class="stacks" aria-label="Unterstützte Technologien">
-      <div class="container">
-        <p class="stacks__label">Vorlagen und Sprachunterstützung für</p>
-        <ul class="stacks__list">
-          <li><span class="dot" style="--c:#149ECA"></span>React</li>
-          <li><span class="dot" style="--c:#7B61FF"></span>React Native</li>
-          <li><span class="dot" style="--c:#A1A3A6"></span>Next.js</li>
-          <li><span class="dot" style="--c:#5FA04E"></span>Node.js</li>
-          <li><span class="dot" style="--c:#3178C6"></span>TypeScript</li>
-          <li><span class="dot" style="--c:#3D7AAB"></span>Python</li>
-          <li><span class="dot" style="--c:#00ADD8"></span>Go</li>
-          <li><span class="dot" style="--c:#F05138"></span>Swift</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Features -->
     <section class="section" id="funktionen">
       <div class="container">
-        <header class="section__header reveal">
+        <header class="section__head">
           <p class="eyebrow">Funktionen</p>
-          <h2>Alles, was du zum Programmieren brauchst.<br>Nichts, was dich bremst.</h2>
-          <p class="section__lead">Inspiriert von den Besten – der Übersicht von WebStorm und der Eleganz von Xcode.</p>
+          <h2>Das, was beim Programmieren täglich gebraucht wird.</h2>
+          <p class="section__lead">CodeX baut auf dem Editor-Kern von VS Code auf und ist so aufgebaut, dass man sich sofort zurechtfindet, wenn man schon einmal eine JetBrains-Oberfläche benutzt hat.</p>
         </header>
 
-        <div class="features">
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#4D8BF5">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /><rect x="3" y="3" width="18" height="18" rx="5" /></svg>
-            </div>
-            <h3>Projekte in Sekunden</h3>
-            <p>React, React Native, Next.js, Python, Go oder Swift: Vorlage wählen, Namen eingeben, fertig. Mit den offiziellen Tools <code>create-vite</code> und <code>create-expo-app</code> – immer auf dem neuesten Stand.</p>
-          </article>
-
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#C77DBB">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M4 12h16M4 17h7" /><path d="m17 15 3 2-3 2" /></svg>
-            </div>
-            <h3>Code-Vorschläge</h3>
-            <p>Vorschläge direkt vom TypeScript-Sprachserver deines Projekts – sie kennen deine Variablen, Typen und Komponenten. Dazu Snippets wie <code>useState</code>, <code>useEffect</code> und mehr.</p>
-          </article>
-
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#F75464">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5m0 3.5v.5" /><path d="M10.3 3.9 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" /></svg>
-            </div>
-            <h3>Fehler sofort sehen</h3>
-            <p>Echte Prüfung mit <code>tsc</code>, <code>esbuild</code>, <code>swiftc</code>, Python und <code>go vet</code>. Fehler werden unterstrichen, am Zeilenende erklärt und in einer Übersicht gesammelt.</p>
-          </article>
-
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#6AAB73">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" /><path d="m7 9 3 3-3 3M12 15h5" /></svg>
-            </div>
-            <h3>Integriertes Terminal</h3>
-            <p>Ein vollwertiges Terminal mit Farben, klickbaren Links und sauberer Darstellung – sogar der QR-Code für Expo Go lässt sich direkt scannen.</p>
-          </article>
-
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#E5C07B">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M8 5.5v13l10.5-6.5L8 5.5Z" /></svg>
-            </div>
-            <h3>Ausführen mit einem Klick</h3>
-            <p>MyApp erkennt dein Projekt und startet es mit ▶ – egal ob <code>npm run dev</code>, <code>npx expo start</code>, <code>go run .</code> oder <code>python3 main.py</code>.</p>
-          </article>
-
-          <article class="feature reveal">
-            <div class="feature__icon" style="--c:#2AACB8">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z" /></svg>
-            </div>
-            <h3>Nativ &amp; schnell</h3>
-            <p>Mit SwiftUI und AppKit für den Mac gebaut. Der Download ist nur rund 2 MB groß, die App startet sofort und fügt sich nahtlos in macOS ein.</p>
-          </article>
-        </div>
+        <dl class="facts">
+          <div class="fact">
+            <dt>Editor mit Code-Vorschlägen</dt>
+            <dd>Vorschläge für JavaScript und TypeScript kennen dein ganzes Projekt, auch die Typen aus <code>node_modules</code>. Dazu Emmet, Formatierung, Klammerfarben, Sticky Lines und eine Minimap.</dd>
+          </div>
+          <div class="fact">
+            <dt>Projekte aus Vorlagen</dt>
+            <dd>Leer, HTML, React mit Vite, Electron, React Native mit Expo oder Node.js mit Express. Auf Wunsch mit TypeScript, Git-Start und automatischem <code>npm install</code>.</dd>
+          </div>
+          <div class="fact">
+            <dt>Echtes Terminal</dt>
+            <dd>Deine normale Shell, mit mehreren Tabs. Jedes Fenster hat sein eigenes Terminal im Ordner des Projekts.</dd>
+          </div>
+          <div class="fact">
+            <dt>Starten mit einem Klick</dt>
+            <dd>CodeX liest die Skripte aus der <code>package.json</code> und bietet sie als Startkonfiguration an. Mit <kbd>⌃R</kbd> läuft das Projekt, mit <kbd>⌘F2</kbd> stoppt es.</dd>
+          </div>
+          <div class="fact">
+            <dt>Git ohne Umweg</dt>
+            <dd>Commit-Fenster mit Auswahlkästchen, Diff-Ansicht, Zurücksetzen, Änderungsmarkierungen im Editor, Verlauf mit Graph, Branches, Push, Pull und Fetch.</dd>
+          </div>
+          <div class="fact">
+            <dt>GitHub eingebaut</dt>
+            <dd>Anmelden per Token, eigene Repositories klonen, ein Projekt mit einem Schritt auf GitHub veröffentlichen und Pull Requests und Issues ansehen. Der Token liegt im Schlüsselbund.</dd>
+          </div>
+          <div class="fact">
+            <dt>Schnell navigieren</dt>
+            <dd>Doppelt <kbd>⇧</kbd> drücken für die Suche über alles, <kbd>⇧⌘O</kbd> für Dateien, <kbd>⌘E</kbd> für zuletzt geöffnete Dateien, <kbd>⇧⌘F</kbd> für die Suche im ganzen Projekt.</dd>
+          </div>
+          <div class="fact">
+            <dt>Dunkel, hell oder wie das System</dt>
+            <dd>Das dunkle Theme ist dem Farbschema „Oceanic“ nachempfunden: Blaugrün, ruhig und ohne grelle Flächen. Es gibt auch eine helle Variante.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <!-- Showcase -->
-    <section class="section section--alt" id="einblicke">
+    <section class="section" id="fenster">
       <div class="container">
-        <header class="section__header reveal">
-          <p class="eyebrow">Einblicke</p>
-          <h2>Gemacht für den Flow.</h2>
+        <header class="section__head">
+          <p class="eyebrow">Mehrere Fenster</p>
+          <h2>Ein Projekt pro Fenster. So viele, wie du brauchst.</h2>
         </header>
 
-        <!-- Completion -->
-        <div class="showcase reveal">
-          <div class="showcase__text">
-            <h3>Vorschläge, die deinen Code verstehen.</h3>
-            <p>Beim Tippen schlägt MyApp passende Variablen, Funktionen und Eigenschaften vor – bei TypeScript direkt aus dem Typsystem. Mit <kbd>↩</kbd> einfügen, mit <kbd>↑</kbd><kbd>↓</kbd> wählen.</p>
-            <ul class="checks">
-              <li>TypeScript-Sprachserver aus deinem Projekt</li>
-              <li>Snippets für React, Python, Go und Swift</li>
-              <li>Teilwort-Suche: <code>uS</code> findet <code>useState</code></li>
+        <div class="split">
+          <div class="split__text">
+            <h3>Frontend und Backend nebeneinander.</h3>
+            <p>Öffnest du ein Projekt, während schon eines läuft, bekommt es ein eigenes Fenster. Jedes Fenster hat seinen eigenen Dateibaum, seine eigenen Tabs und sein eigenes Terminal.</p>
+            <ul class="list">
+              <li>Ist ein Projekt schon offen, holt CodeX dessen Fenster nach vorn</li>
+              <li>Neue Fenster erscheinen leicht versetzt, nicht übereinander</li>
+              <li>Theme und Schrift gelten sofort in allen Fenstern</li>
+              <li>Neues Fenster mit <kbd>⇧⌘N</kbd></li>
             </ul>
           </div>
-
-          <div class="code-card" aria-label="Beispiel für Code-Vorschläge im Editor">
-            <div class="window__bar" aria-hidden="true"><span></span><span></span><span></span><em>App.tsx</em></div>
-            <pre class="code"><code><span class="ln">11</span><span class="k">export default function</span> <span class="f">App</span>() {
-<span class="ln">12</span>  <span class="k">const</span> [tasks, setTasks] = <span class="f">useState</span>&lt;<span class="t">Task</span>[]&gt;([]);
-<span class="ln">13</span>  <span class="k">const</span> [draft, setDraft] = <span class="f">useState</span>(<span class="s">""</span>);
-<span class="ln">14</span>
-<span class="ln">15</span>  <span class="k">function</span> <span class="f">addTask</span>() {
-<span class="ln">16</span>    <span class="hl">set</span><span class="caret"></span>
-<span class="ln">17</span>  }</code></pre>
-            <div class="completion" role="presentation">
-              <div class="completion__row is-selected"><span class="badge badge--fn">ƒ</span><b>set</b>Tasks<em>React.Dispatch&lt;…&gt;</em></div>
-              <div class="completion__row"><span class="badge badge--fn">ƒ</span><b>set</b>Draft<em>React.Dispatch&lt;…&gt;</em></div>
-              <div class="completion__row"><span class="badge badge--fn">ƒ</span><b>set</b>Timeout<em>global</em></div>
-              <div class="completion__row"><span class="badge badge--fn">ƒ</span><b>set</b>Interval<em>global</em></div>
-              <div class="completion__row"><span class="badge badge--cls">C</span><b>Set</b><em>SetConstructor</em></div>
-              <div class="completion__footer"><span>↩ einfügen</span><span>↑↓ wählen</span><span>esc schließen</span><span class="right">TypeScript</span></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Errors -->
-        <div class="showcase showcase--reverse reveal">
-          <div class="showcase__text">
-            <h3>Fehler finden, bevor sie live gehen.</h3>
-            <p>Typfehler, Syntaxfehler und vergessene Klammern werden direkt im Code markiert und am Zeilenende erklärt – genau wie in Xcode. Ein Klick in der Problemliste springt an die richtige Stelle.</p>
-            <ul class="checks">
-              <li>Prüfung beim Tippen und beim Speichern</li>
-              <li>Markierungen in Zeilenleiste und Statusleiste</li>
-              <li>Funktioniert mit Vite-, Expo- und Next.js-Projekten</li>
-            </ul>
-          </div>
-          <figure class="window window--native">
-            <img src="assets/screenshots/errors.jpg" width="2400" height="1507" loading="lazy"
-                 alt="Fehlererkennung in MyApp: rot markierte TypeScript-Fehler mit Erklärung am Zeilenende und Problemliste">
+          <figure class="shot" style="margin:0">
+            <img src="assets/screenshots/welcome.jpg" width="2400" height="1500" loading="lazy"
+                 alt="Startfenster von CodeX mit der Liste der zuletzt geöffneten Projekte">
           </figure>
         </div>
 
-        <!-- Start -->
-        <div class="showcase reveal">
-          <div class="showcase__text">
-            <h3>Vom Start bis zur ersten Zeile in Sekunden.</h3>
-            <p>Der Startbildschirm zeigt alle Projekte aus deinem Projektordner und die zuletzt geöffneten. Neue Projekte entstehen mit dem Assistenten – inklusive <code>npm install</code> und Git.</p>
-            <ul class="checks">
-              <li>Eigener Projektordner wie in WebStorm</li>
-              <li>Projekttyp wird automatisch erkannt</li>
-              <li>Durchsuchbare Projektliste</li>
+        <div class="split split--flip">
+          <div class="split__text">
+            <h3>Vom leeren Ordner zum laufenden Projekt.</h3>
+            <p>Der Assistent legt das Projekt an, startet Git und installiert die Pakete. Danach öffnet sich der Editor und die Startkonfiguration steht schon bereit.</p>
+            <ul class="list">
+              <li>Vorlagen für Web, Desktop, Mobil und Backend</li>
+              <li>TypeScript, Git und Installation per Haken wählbar</li>
+              <li>Standardordner frei einstellbar</li>
             </ul>
           </div>
-          <div class="stack-shots">
-            <figure class="window window--native">
-              <img src="assets/screenshots/welcome.jpg" width="2400" height="877" loading="lazy"
-                   alt="Startbildschirm von MyApp mit Projektliste">
-            </figure>
-            <figure class="window window--floating">
-              <img src="assets/screenshots/wizard.jpg" width="1400" height="1050" loading="lazy"
-                   alt="Assistent für neue Projekte mit Vorlagen für React, React Native, Next.js und mehr">
-            </figure>
-          </div>
+          <figure class="shot" style="margin:0">
+            <img src="assets/screenshots/wizard.jpg" width="2400" height="1500" loading="lazy"
+                 alt="Assistent für neue Projekte mit Vorlagen für HTML, React, Electron, React Native und Node.js">
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Download -->
     <section class="section" id="download">
       <div class="container">
-        <div class="download reveal">
-          <div class="download__main">
-            <img class="download__icon" src="assets/icon.svg" alt="" width="88" height="88">
-            <h2>MyApp für macOS</h2>
-            <p class="section__lead">Lade die aktuelle Version herunter und leg direkt los.</p>
+        <header class="section__head">
+          <p class="eyebrow">Download</p>
+          <h2>CodeX 1.0 für macOS</h2>
+          <p class="section__lead">Eine Version für Macs mit Apple-Chip und eine für Macs mit Intel-Prozessor. Beide brauchen macOS 13 oder neuer.</p>
+        </header>
 
-            <a class="btn btn--primary btn--large" href="downloads/MyApp-1.0-macOS.zip" download>
-              <svg class="icon icon--apple" viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.68 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.52-.71 2.84-.71 1.33 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.33-3.5ZM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.22Z"/></svg>
-              <span class="btn__text">
-                <strong>Download für macOS</strong>
-                <small>MyApp-1.0-macOS.zip · 1,7 MB</small>
-              </span>
+        <div class="dl">
+          <article class="dl__card">
+            <h3>Apple Silicon</h3>
+            <p class="chip">M1, M2, M3, M4 und neuere</p>
+            <a class="btn btn--solid" href="https://github.com/leonhr03/codeEditorWebsite/releases/download/v1.0.0/CodeX-1.0.0-AppleSilicon.dmg">
+              <strong>CodeX-1.0.0-AppleSilicon.dmg</strong>
+              <small>125 MB</small>
             </a>
-
-            <dl class="specs">
-              <div><dt>Version</dt><dd>1.0</dd></div>
-              <div><dt>System</dt><dd>macOS 27 oder neuer</dd></div>
-              <div><dt>Prozessor</dt><dd>Apple Silicon</dd></div>
-              <div><dt>Größe</dt><dd>1,7 MB</dd></div>
+            <dl class="meta">
+              <div><dt>Version</dt><dd>1.0.0</dd></div>
+              <div><dt>System</dt><dd>macOS 13 oder neuer</dd></div>
+              <div><dt>Architektur</dt><dd>arm64</dd></div>
             </dl>
-
-            <div class="checksum">
-              <span class="checksum__label">SHA-256</span>
-              <code id="sha">a71544e3cf69eef25df7236bd94c096da8d7d8584bc9efc8f32dd335566727e0</code>
-              <button class="copy" type="button" data-copy="#sha" aria-label="Prüfsumme kopieren">Kopieren</button>
+            <div class="sha">
+              <code id="sha-arm">0898a529c49eb6d19b6861ca84d2409dcc4075f1500508efdd11feb7aeba0fd5</code>
+              <button class="copy" type="button" data-copy="#sha-arm" aria-label="SHA-256 für Apple Silicon kopieren">SHA-256 kopieren</button>
             </div>
-          </div>
+          </article>
 
-          <div class="download__steps">
-            <h3>Installation</h3>
-            <ol class="steps">
-              <li>
-                <strong>Herunterladen &amp; entpacken</strong>
-                <span>Öffne die ZIP-Datei im Download-Ordner – sie wird automatisch entpackt.</span>
-              </li>
-              <li>
-                <strong>In „Programme“ ziehen</strong>
-                <span>Ziehe <em>MyApp</em> in deinen Programme-Ordner.</span>
-              </li>
-              <li>
-                <strong>Beim ersten Start bestätigen</strong>
-                <span>Da diese Vorabversion noch nicht von Apple notarisiert ist, zeigt macOS einen Hinweis. Öffne dann <em>Systemeinstellungen → Datenschutz &amp; Sicherheit</em> und klicke bei MyApp auf <em>„Dennoch öffnen“</em>.</span>
-              </li>
-            </ol>
-            <p class="tip">
-              <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8v.5" /></svg>
-              <span>Für JavaScript- und TypeScript-Projekte wird <a href="https://nodejs.org" rel="noopener">Node.js</a> benötigt.</span>
-            </p>
-          </div>
+          <article class="dl__card">
+            <h3>Intel</h3>
+            <p class="chip">Macs mit Intel-Prozessor</p>
+            <a class="btn" href="https://github.com/leonhr03/codeEditorWebsite/releases/download/v1.0.0/CodeX-1.0.0-Intel.dmg">
+              <strong>CodeX-1.0.0-Intel.dmg</strong>
+              <small>132 MB</small>
+            </a>
+            <dl class="meta">
+              <div><dt>Version</dt><dd>1.0.0</dd></div>
+              <div><dt>System</dt><dd>macOS 13 oder neuer</dd></div>
+              <div><dt>Architektur</dt><dd>x86_64</dd></div>
+            </dl>
+            <div class="sha">
+              <code id="sha-intel">8048b8179672bcbe95d97dc3dc21ad0a4a919ef261051cbfe315d84e171e9bd2</code>
+              <button class="copy" type="button" data-copy="#sha-intel" aria-label="SHA-256 für Intel kopieren">SHA-256 kopieren</button>
+            </div>
+          </article>
         </div>
+
+        <h3 id="welcher-mac" style="margin-bottom:12px">Welcher Mac ist es?</h3>
+        <p style="color:var(--text-2);max-width:40em">Klicke oben links auf das Apple-Symbol und wähle <em>Über diesen Mac</em>. Steht dort bei „Chip“ ein Eintrag mit M, nimm die Apple-Silicon-Version. Steht dort „Prozessor“ mit Intel, nimm die Intel-Version.</p>
+
+        <h3 style="margin:40px 0 20px">Installation</h3>
+        <ol class="steps">
+          <li>
+            <strong>Öffnen</strong>
+            <span>Doppelklick auf die heruntergeladene DMG-Datei.</span>
+          </li>
+          <li>
+            <strong>In „Programme“ ziehen</strong>
+            <span>Ziehe CodeX in den Programme-Ordner und wirf das Laufwerk aus.</span>
+          </li>
+          <li>
+            <strong>Beim ersten Start bestätigen</strong>
+            <span>CodeX ist nicht von Apple notarisiert. Öffne <em>Systemeinstellungen → Datenschutz &amp; Sicherheit</em> und klicke bei CodeX auf <em>„Dennoch öffnen“</em>.</span>
+          </li>
+        </ol>
+        <p class="note">Meldet macOS, die App sei beschädigt, hilft dieser Befehl im Terminal: <code>xattr -dr com.apple.quarantine /Applications/CodeX.app</code></p>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section section--alt" id="faq">
-      <div class="container container--narrow">
-        <header class="section__header reveal">
+    <section class="section" id="faq" style="border-bottom:0">
+      <div class="narrow">
+        <header class="section__head">
           <p class="eyebrow">FAQ</p>
           <h2>Häufige Fragen</h2>
         </header>
-
         <div class="faq">
-          <details class="reveal">
+          <details>
             <summary>Warum warnt macOS beim ersten Öffnen?</summary>
-            <p>MyApp ist signiert, aber diese Vorabversion wurde noch nicht von Apple notarisiert. macOS fragt deshalb einmalig nach. Unter <em>Systemeinstellungen → Datenschutz &amp; Sicherheit</em> kannst du die App mit „Dennoch öffnen“ starten. Danach öffnet sie sich ganz normal.</p>
+            <p>CodeX ist signiert, aber nicht von Apple notarisiert, weil dafür ein kostenpflichtiges Entwicklerkonto nötig ist. macOS fragt deshalb einmal nach. Danach startet die App wie jede andere.</p>
           </details>
-          <details class="reveal">
-            <summary>Welche Sprachen und Frameworks werden unterstützt?</summary>
-            <p>Vorlagen gibt es für React, React Native (Expo), Next.js, Node.js, TypeScript, Python, Go und Swift. Syntax-Hervorhebung, Fehlererkennung und Code-Vorschläge funktionieren für JavaScript, TypeScript, JSX/TSX, Python, Go, Swift und JSON.</p>
+          <details>
+            <summary>Läuft CodeX auf Intel-Macs?</summary>
+            <p>Ja. Es gibt eine eigene Version für Intel-Prozessoren. Sie ist kein Umweg über Rosetta, sondern für Intel gebaut.</p>
           </details>
-          <details class="reveal">
-            <summary>Woher kommen die Code-Vorschläge?</summary>
-            <p>Bei TypeScript- und JavaScript-Projekten nutzt MyApp den TypeScript-Sprachserver, der mit deinem Projekt installiert wird – die Vorschläge kennen also deine Typen und Komponenten. Für Swift wird SourceKit aus Xcode verwendet. Zusätzlich gibt es eingebaute Snippets und Vorschläge für jede unterstützte Sprache.</p>
+          <details>
+            <summary>Was muss ich zusätzlich installieren?</summary>
+            <p>Für Projekte mit JavaScript oder TypeScript brauchst du Node.js, für Git-Funktionen Git. CodeX bringt beides nicht mit, benutzt aber die Programme, die auf deinem Mac schon da sind.</p>
           </details>
-          <details class="reveal">
-            <summary>Läuft MyApp auch auf Intel-Macs?</summary>
-            <p>MyApp benötigt macOS 27 oder neuer und läuft auf Macs mit Apple Silicon.</p>
+          <details>
+            <summary>Welche Sprachen werden unterstützt?</summary>
+            <p>Hervorhebung gibt es für sehr viele Sprachen, darunter Python, Go, Rust, Java, PHP, Swift und Markdown. Die tiefen Code-Vorschläge mit Typwissen gibt es für JavaScript, TypeScript, HTML, CSS und JSON.</p>
           </details>
-          <details class="reveal">
-            <summary>Was brauche ich zusätzlich?</summary>
-            <p>Für Web- und React-Native-Projekte Node.js, für Python-Projekte Python 3, für Go-Projekte Go und für Swift-Projekte Xcode bzw. die Command Line Tools. Fehlt ein Werkzeug, funktioniert der Editor trotzdem – nur die jeweilige Prüfung entfällt.</p>
+          <details>
+            <summary>Wie sicher ist die GitHub-Anmeldung?</summary>
+            <p>Du erzeugst einen Token auf GitHub und fügst ihn in CodeX ein. Gespeichert wird er verschlüsselt im Schlüsselbund von macOS, nicht im Klartext.</p>
           </details>
         </div>
-      </div>
-    </section>
-
-    <!-- Final CTA -->
-    <section class="cta">
-      <div class="container cta__inner reveal">
-        <h2>Bereit für deinen nächsten Build?</h2>
-        <p>Herunterladen, Vorlage wählen und das erste Projekt in unter einer Minute starten.</p>
-        <a class="btn btn--primary btn--large" href="#download">Jetzt herunterladen</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a class="brand brand--small" href="#top">
-        <img src="assets/icon.svg" alt="" width="22" height="22">
-        <span>MyApp</span>
-      </a>
-      <p>© <span data-year>2026</span> MyApp. Alle Rechte vorbehalten.</p>
+      <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="20" height="20"><span>CodeX</span></a>
+      <span>© <span data-year>2026</span> CodeX</span>
       <nav class="footer__links" aria-label="Rechtliches">
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
